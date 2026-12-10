@@ -11,8 +11,6 @@
 
 ## About Me
 
-- | 17 y/o | he/him |
-- | a lvl candidate |
 - | i like **python** & **c++** |
 - | **electronics** enthusiast |
 - | linux larper |
